@@ -1,0 +1,21 @@
+// scss/_header.scss
+@use 'variables' as *;
+
+.hero {
+  background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), 
+              url('../images/desktop/image-hero.jpg') no-repeat center/cover;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+
+  &__title {
+    color: $white;
+    font-family: $font-josefin;
+    font-size: 4.5rem;
+    text-transform: uppercase;
+    border: 2px solid $white;
+    padding: 2.5rem;
+    max-width: 650px;
+    line-height: 1;
+  }
+}

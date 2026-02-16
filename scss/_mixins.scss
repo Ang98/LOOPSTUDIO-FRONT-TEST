@@ -1,0 +1,28 @@
+@use 'variables' as *;
+
+@mixin breakpoint-up {
+  @media (min-width: 50rem) {
+    @content;
+  }
+}
+
+@mixin link-underline {
+  position: relative;
+  padding-bottom: 0.5rem;
+
+  &::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 0;
+    height: 2px;
+    background-color: $white;
+    transition: all 0.3s ease;
+  }
+
+  &:hover::after {
+    width: 100%;
+    left: 0;
+  }
+}
